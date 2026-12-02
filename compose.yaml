@@ -1,0 +1,13 @@
+services:
+  wallet:
+    build: .
+    ports:
+      - "127.0.0.1:${WALLET_PORT:-8000}:8000"
+    volumes:
+      - wallet-data:/data
+    restart: unless-stopped
+
+volumes:
+  wallet-data:
+    name: ${WALLET_VOLUME:-monevo-data}
+    external: true
