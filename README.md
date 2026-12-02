@@ -26,6 +26,20 @@ docker volume create monevo-data && WALLET_PORT=8080 docker compose up --build -
 
 Use the same build-and-run command after pulling updates. Docker reuses the external `monevo-data` volume, mounted at `/data`, so SQLite balances and idempotency records survive container replacement. Stop the app with `docker compose down`. The volume is preserved.
 
+## Screenshots
+
+### Account setup
+
+![First-time wallet screen with a Create account button](docs/screenshots/onboarding.png)
+
+### Wallet balance
+
+![Account selector, an INR balance of ₹1,250.50, and a deposit confirmation](docs/screenshots/wallet-balance.png)
+
+### Transfer funds
+
+![Transfer form with a destination account selected and ₹250.00 entered](docs/screenshots/transfer.png)
+
 ## Run locally without Docker
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and Node.js 24. From the repository root, run the following commands.
